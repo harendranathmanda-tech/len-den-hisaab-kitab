@@ -1,0 +1,16 @@
+﻿{
+    "name": "अपना काम अपना रुपया",
+    "short_name": "पैसा ट्रैकर",
+    "description": "निजी खाता बुक और लेन-देन प्रबंधन ऐप",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4a90e2",
+    "icons": [
+        {
+            "src": "icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
